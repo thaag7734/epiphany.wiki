@@ -1,0 +1,1 @@
+![Database Schema Diagram](https://epiphany-static.s3.us-east-1.amazonaws.com/1730937532.jpg)
